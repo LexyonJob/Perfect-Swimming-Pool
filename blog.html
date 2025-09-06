@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+      @theme {
+
+      }
+      #dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 90px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+}
+
+#dropdown:hover .dropdown-content {
+  display: block;
+}
+    </style>
+    <title>Perfect Blog</title>
+  </head>
+  <body class="dark:bg-gray-900">
+    <!-- nav -->
+            <nav class="bg-[url('perfect2.jpg')] bg-cover bg-no-repeat p-4 sticky top-0">
+            <div class="container mx-auto flex items-center">
+              <button type="button" onclick="document.body.classList.toggle('dark')" class="text-blue-500 font-bold text-xl md:ms-5 md:text-4xl text-[20px] md:flex md:gap-2"><span class="block">Perf<span class="underline text-red-500">ect</span></span><span class="text-red-500 md:text-xl text-[15px] md:mt-3"> SwimmingPool</span></button>
+
+              <div id="dropdown" class="ms-35">
+                <span class="md:hidden"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list bg-white rounded-full" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+        </svg></span>
+                <div class="dropdown-content">
+                  <p><a href="Home.html">Home</a></p>
+                  <p><a href="about.html">About</a></p>
+                  <p><a href="activities.html">Activities</a></p>
+                  <p><a href="blog.html">Blog</a></p>
+                </div>
+            </div>
+
+              <!-- Links -->
+              <div id="menu" class="md:flex md:space-x-7 md:ms-40 md:text-[16px] text-[12px] hidden">
+                <a href="Home.html" class="px-2 py-1 rounded-xl hover:text-white">Home</a>
+                <a href="about.html" class="px-2 py-1 rounded-xl hover:text-white">About</a>
+                <a href="activities.html" class="px-2 py-1 rounded-xl hover:text-white">Activities</a>
+                <a href="blog.html" class="px-2 py-1 rounded-xl hover:text-white">Blog</a>
+              </div>
+
+              <a href="contact.html" class="bg-white rounded-2xl px-3 py-1 md:text-[16px] text-[11px] md:ms-112 ms-11 hover:bg-gray-300 transition duration-300 hover:scale-105">Contact Us</a>
+            </div>
+          </nav>
+        <!-- navbar -->
+
+        <!-- content -->
+        <div class="md:mx-30">
+
+          <div class="flex md:text-[18px] text-[8px] md:gap-13 gap-3 font-mono text-gray-600 md:mb-10 mb-3 dark:text-white">
+            <p class="hover:text-sky-500">ALL TOPICS</p>
+            <p class="hover:text-sky-500">ACTIVITIES</p>
+            <p class="hover:text-sky-500">POOLS AND RESTAURANT</p>
+            <p class="hover:text-sky-500">VECATION</p>
+            <p class="hover:text-sky-500">FUNPLACE</p>
+            <p class="hover:text-sky-500">HANGOUT</p>
+            <p class="hover:text-sky-500">AWESOME</p>
+            <p class="hover:text-sky-500">SUMMER</p>
+          </div>
+
+          <div class="flex dark:text-white px-3">
+            <h1 class="md:text-6xl text-4xl font-semibold">Latest</h1>
+            <h1 class="text-3xl font-semibold md:ms-270 md:mt-6 md:mb-9 mt-85 absolute">View Latest</h1>
+          </div>
+
+          <div class="md:flex gap-8 dark:text-white px-3">
+            <img src="perfect1.jpg" class="w-100 h-70 rounded-lg shadow-sm md:w-200 md:h-160  ">
+            <div class="">
+             <div class="flex gap-8 mb-3">
+              <div class="max-w-50">
+                <img src="perfect2.jpg" class="md:size-50 size-40 mt-20 md:mt-0 rounded-lg shadow-sm">
+                <p class="md:text-[15px] text-[12px] font-mono text-gray-800 mt-1">FUNPLACE</p>
+                <p class="md:text-[20px] text-[17px] font-medium">Have Fun Here:The Best Pool In Myanmar, Visit Us!</p>
+              </div>
+              <div class="max-w-50">
+                <img src="perfect3.jpg" class="md:size-50 size-40 mt-20 md:mt-0 rounded-lg shadow-sm">
+                <p class="md:text-[15px] text-[12px] font-mono text-gray-800 mt-1">PERFECT</p>
+                <p class="md:text-[20px] text-[17px] font-medium">We Are So Proud To Satisfie You, And We Would Try More!</p>
+              </div>
+             </div>
+
+             <div class="flex gap-8 dark:text-white">
+              <div class="max-w-50">
+                <img src="perfect6.jpg" class="md:size-50 size-40 rounded-lg shadow-sm">
+                <p class="md:text-[15px] text-[12px] font-mono text-gray-800 mt-1">PLACE TO TAKE PIC</p>
+                <p class="md:text-[20px] text-[17px] font-medium">An Extra To Take Beautiful Pictures Of All Of You, Just Visit!</p>
+              </div>
+              <div class="max-w-50 me-6">
+                <img src="perfect4.jpg" class="md:size-50 size-40 rounded-lg shadow-sm">
+                <p class="md:text-[15px] text-[12px] font-mono text-gray-800 mt-1">PERFECT</p>
+                <p class="md:text-[20px] text-[17px] font-medium">We Are So Proud To Satisfie You, And We Would Try More!</p>
+              </div>
+             </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- content -->
+
+        <!-- footer -->
+          <div class="bg-gray-800 text-center md:mt-21 md:text-[16px] text-[12px] mt-10">
+            <div class="space-x-4 pt-10 container">
+              <a href="Home.html" class="text-gray-500 hover:text-white">Home</a>
+              <a href="about.html" class="text-gray-500 hover:text-white">About</a>
+              <a href="activities.html" class="text-gray-500 hover:text-white">Activities</a>
+              <a href="blog.html" class="text-gray-500 hover:text-white">Blog</a>
+              <a href="contact.html" class="text-gray-500 hover:text-white">Contact Us</a>
+            </div>
+
+            <p class="text-gray-500 mt-3 pb-5">2025 Company, Inc</p>
+          </div>
+  </body>
+</html>

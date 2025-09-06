@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Another Version Of Perfect</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+
+      }
+      #dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 90px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+}
+
+#dropdown:hover .dropdown-content {
+  display: block;
+}
+
+    </style>
+  <body>
+<!-- navbar -->
+<div class="bg-[url('perfect2.jpg')] bg-cover bg-center h-screen bg-no-repeat">
+    <nav class="bg-transparent p-4 sticky top-0">
+    <div class="container mx-auto flex items-center">
+      <div onclick="document.body.classList.toggle('dark')" class="text-blue-500 font-bold text-xl md:ms-5 md:text-4xl text-[20px] md:flex md:gap-2"><span class="block">Perf<span class="underline text-red-500">ect</span></span><span class="text-red-500 md:text-xl text-[15px] md:mt-3"> SwimmingPool</span></div>
+
+      <div id="dropdown" class="ms-35">
+        <span class="md:hidden"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list bg-white rounded-full" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+</svg></span>
+        <div class="dropdown-content">
+          <p><a href="Home.html">Home</a></p>
+          <p><a href="about.html">About</a></p>
+          <p><a href="activities.html">Activities</a></p>
+          <p><a href="blog.html">Blog</a></p>
+        </div>
+    </div>
+
+        <!-- Links -->
+      <div class="md:flex md:space-x-7 md:ms-40 md:text-[16px] text-[12px] hidden">
+        <a href="Home.html" class="px-2 py-1 rounded-xl hover:text-white">Home</a>
+        <a href="about.html" class="px-2 py-1 rounded-xl hover:text-white">About</a>
+        <a href="activities.html" class="px-2 py-1 rounded-xl hover:text-white">Activities</a>
+        <a href="blog.html" class="px-2 py-1 rounded-xl hover:text-white">Blog</a>
+      </div>
+
+      <a href="contact.html" class="bg-white rounded-2xl px-3 py-1 md:text-[16px] text-[11px] md:ms-112 ms-11 hover:bg-gray-300 transition duration-300 hover:scale-105">Contact Us</a>
+    </div>
+  </nav>
+
+<!-- navbar -->
+
+<!-- first page -->
+  <div class="bg-white rounded-lg md:max-w-80 max-w-60 p-4 md:mt-88 ms-5 mt-62">
+    <h1 class="md:text-[35px] text-[25px] font-medium">We provide the best <span class="text-blue-500">pool</span>.</h1>
+    <p class="text-[13px] font-medium mt-3">Going to the pool is a fun part, let us handle the rest.</p>
+    <button type="button" class="bg-blue-500 md:px-4 md:py-1 px-2 py-1 rounded-2xl mt-6 hover:bg-blue-400 transition duration-300 hover:scale-105 text-white">See More</button>
+  </div>
+</div>
+<!-- first page -->
+
+<!-- footer -->
+  <div class="bg-gray-800 text-center md:text-[16px] text-[12px]">
+    <div class="space-x-4 pt-10 container">
+      <a href="Home.html" class="text-gray-500 hover:text-white">Home</a>
+      <a href="about.html" class="text-gray-500 hover:text-white">About</a>
+      <a href="activities.html" class="text-gray-500 hover:text-white">Activities</a>
+      <a href="blog.html" class="text-gray-500 hover:text-white">Blog</a>
+      <a href="contact.html" class="text-gray-500 hover:text-white">Contact Us</a>
+    </div>
+
+    <p class="text-gray-500 mt-3 pb-5">2025 Company, Inc</p>
+  </div>
+<!-- footer -->
+
+  </body>
+</html>

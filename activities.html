@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0)">
+    <title>Perfect Activities</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+      @theme {
+
+      }
+      #dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 90px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+}
+
+#dropdown:hover .dropdown-content {
+  display: block;
+}
+    </style>
+  </head>
+  <body>
+    <!-- nav -->
+            <nav class="bg-[url('perfect2.jpg')] bg-cover bg-no-repeat p-4 sticky top-0">
+            <div class="container mx-auto flex items-center">
+              <button type="button" onclick="document.body.classList.toggle('dark')" class="text-blue-500 font-bold text-xl md:ms-5 md:text-4xl text-[20px] md:flex md:gap-2"><span class="block">Perf<span class="underline text-red-500">ect</span></span><span class="text-red-500 md:text-xl text-[15px] md:mt-3"> SwimmingPool</span></button>
+
+              <div id="dropdown" class="ms-35">
+                <span class="md:hidden"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list bg-white rounded-full" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+        </svg></span>
+                <div class="dropdown-content">
+                  <p><a href="Home.html">Home</a></p>
+                  <p><a href="about.html">About</a></p>
+                  <p><a href="activities.html">Activities</a></p>
+                  <p><a href="blog.html">Blog</a></p>
+                </div>
+            </div>
+
+              <!-- Links -->
+              <div id="menu" class="md:flex md:space-x-7 md:ms-40 md:text-[16px] text-[12px] hidden">
+                <a href="Home.html" class="px-2 py-1 rounded-xl hover:text-white">Home</a>
+                <a href="about.html" class="px-2 py-1 rounded-xl hover:text-white">About</a>
+                <a href="activities.html" class="px-2 py-1 rounded-xl hover:text-white">Activities</a>
+                <a href="blog.html" class="px-2 py-1 rounded-xl hover:text-white">Blog</a>
+              </div>
+
+              <a href="contact.html" class="bg-white rounded-2xl px-3 py-1 md:text-[16px] text-[11px] md:ms-112 ms-11 hover:bg-gray-300 transition duration-300 hover:scale-105">Contact Us</a>
+            </div>
+          </nav>
+        <!-- navbar -->
+      <div class="dark:bg-gray-900">
+        <h1 class="text-center font-bold md:text-[50px] text-[30px] mb-10 dark:text-white">How It works!</h1>
+        <div class="md:grid grid-cols-2 md:mx-70 md:gap-10">
+          <img src="perfect1.jpg" alt="" class="md:size-100 w-100 h-50 md:ms-auto ms-3 rounded-xl shadow-xl">
+          <div class="dark:text-white ms-3">
+          <h1 class="md:text-[45px] text-[25px] font-semibold inline">Diving into Dreams <span class="text-sky-500">Our Aquatic</span> Revolution</h1>
+          <img src="umbrella.jpg" alt="" class="md:size-25 size-13 md:ms-70 ms-35 mt-[-40px] rounded-full md:mt-[-100px]">
+          <p class="md:text-[16px] text-[12px]">This is how our pool looks like, and we hope it will satisfied you. In there, there are two pools and even one slide that children or even adult can ride, which would satisfied you for sure. And we are welcoming everyoen who would wanna come even without any actions.</p>
+          <button type="button" class="bg-sky-600 rounded-2xl text-white px-3 py-1 mt-5 hover:bg-sky-700 transition duration-300 hover:scale-105 md:text-[16px] text-[13px]">Learn More</button>
+          </div>
+        </div>
+
+      <div class="md:grid grid-cols-2 md:mx-70 gap-10 mt-20">
+        <div class="dark:text-white">
+          <h1 class="font-medium md:text-[70px] text-[30px] md:text-center ps-3">Our <span class="text-sky-500">Clients</span> Feedback.</h1>
+          <div class="max-w-110 shadow-xl md:leading-9 md:text-[16px] text-[12px] p-3">
+            <p>We have got the greatest feedbacks and reviews from our lovely Clients, and we hope more to entertain all of you. We would try our best to satisfie you. Thank You So Much for all your supports. Without any of you, we wouldn't be like this. ThankYou.<span class="text-red-500 ms-60">-Perfect Team</span></p>
+          </div>
+        </div>
+        <img src="perfect2.jpg" alt="" class="rounded-xl md:size-100 w-100 h-50 ms-3">
+      </div>
+
+      <!-- footer -->
+        <div class="bg-gray-800 text-center md:mt-21 md:text-[16px] text-[12px] mt-10">
+          <div class="space-x-4 pt-10 container">
+            <a href="Home.html" class="text-gray-500 hover:text-white">Home</a>
+            <a href="about.html" class="text-gray-500 hover:text-white">About</a>
+            <a href="activities.html" class="text-gray-500 hover:text-white">Activities</a>
+            <a href="blog.html" class="text-gray-500 hover:text-white">Blog</a>
+            <a href="contact.html" class="text-gray-500 hover:text-white">Contact Us</a>
+          </div>
+
+          <p class="text-gray-500 mt-3 pb-5">2025 Company, Inc</p>
+        </div>
+    </div>
+  </body>
+</html>
